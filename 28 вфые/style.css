@@ -1,0 +1,90 @@
+:root{
+    --btn__color: #C2FBD7;
+    --text__color: #000000;
+    --btn__text__color: #008000;
+    --container: 1026px;
+
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    max-width: var(--container);
+    margin: 0 auto;
+}
+
+.nav__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 37px 0;
+}
+
+.nav__list{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav__list > li > a{
+    text-decoration: none;
+    color: var(--text__color);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav__list > li > a:hover{
+    color: wheat;
+    transition: 1s all ease;
+}
+.header__container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding: 85px 37px;
+}
+
+.header__container > h1{
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--text__color);
+    text-align: center;
+}
+
+.header__container > p{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text__color);
+    text-align: center;
+}
+
+.btn{
+    padding: 15px 30px;
+    background-color: var(--btn__color);
+    color: var(--btn__text__color);
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: var(--btn__text__color);
+    color: var(--btn__color);
+    transition: 1s all ease;
+}
+
+
+
+
+
+
+
+
+
